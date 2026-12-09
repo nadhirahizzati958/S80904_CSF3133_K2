@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Nature</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Side Navigation -->
+    <nav id="sideNav" class="side-nav">
+        <button class="close-btn" onclick="closeNav()">×</button>
+        <h2>Explore Nature</h2>
+        <a href="#home" onclick="closeNav()">Home</a>
+        <a href="#about" onclick="closeNav()">About</a>
+        <a href="#destinations" onclick="closeNav()">Destinations</a>
+        <a href="#gallery" onclick="closeNav()">Gallery</a>
+        <a href="#join" onclick="closeNav()">Join Us</a>
+    </nav>
+
+    <header class="topbar">
+        <button class="menu-btn" onclick="openNav()">☰</button>
+        <div class="logo">🌿 Explore Nature</div>
+        <a href="#join" class="top-link">Join Us</a>
+    </header>
+
+    <!-- Transparent Image Text -->
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <p class="small-heading">WELCOME TO THE GREAT OUTDOORS</p>
+            <h1>Explore Nature,<br>Discover Beauty</h1>
+            <p>Nature is full of beautiful places waiting to be explored.</p>
+            <a href="#destinations" class="main-btn">Explore Now</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="about-text">
+            <p class="small-heading">ABOUT US</p>
+            <h2>Discover the Beauty of Nature</h2>
+            <p>
+                Explore Nature is a website created for people who love
+                the outdoors. Discover amazing natural destinations,
+                enjoy beautiful landscapes and learn how to appreciate
+                and protect our environment.
+            </p>
+        </div>
+
+        <div class="about-image"></div>
+    </section>
+
+    <!-- Automatic Slideshow -->
+    <section id="destinations" class="section destinations">
+        <p class="small-heading">FIND YOUR NEXT ADVENTURE</p>
+        <h2>Explore Amazing Destinations</h2>
+        <p class="section-intro">
+            Discover wonderful places and enjoy the beauty of our planet.
+        </p>
+
+        <div class="slideshow">
+            <img id="slideImage"
+                 src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200"
+                 alt="Beautiful green forest">
+
+            <div class="slide-caption">
+                <h3 id="slideTitle">Green Forest</h3>
+                <p id="slideDescription">Experience the peaceful beauty of nature.</p>
+            </div>
+
+            <button class="slide-btn prev" onclick="changeSlide(-1)">❮</button>
+            <button class="slide-btn next" onclick="changeSlide(1)">❯</button>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section gallery">
+        <p class="small-heading">NATURE GALLERY</p>
+        <h2>Explore the Wonders of Nature</h2>
+
+        <div class="gallery-grid">
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=700"
+                     alt="Waterfall">
+                <h3>Waterfalls</h3>
+            </div>
+
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=700"
+                     alt="Mountains">
+                <h3>Mountains</h3>
+            </div>
+
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700"
+                     alt="Beach">
+                <h3>Beaches</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Card -->
+    <section class="section profile-section">
+        <p class="small-heading">MEET OUR EXPLORER</p>
+        <h2>Nature Explorer Profile</h2>
+
+        <div class="profile-card">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500"
+                 alt="Nature explorer profile">
+
+            <h3>Nature Explorer</h3>
+            <p class="profile-role">Adventure Lover 🌱</p>
+            <p>
+                Passionate about exploring beautiful places,
+                enjoying outdoor activities and protecting nature.
+            </p>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+                <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Progress Bar -->
+    <section class="section progress-section">
+        <p class="small-heading">OUR EXPLORATION JOURNEY</p>
+        <h2>Nature Exploration Progress</h2>
+        <p>
+            Every adventure is a new opportunity to discover
+            and appreciate the natural world.
+        </p>
+
+        <div class="progress-label">
+            <span>Exploration Goal</span>
+            <span>75%</span>
+        </div>
+
+        <div class="progress-container">
+            <div class="progress-bar"></div>
+        </div>
+    </section>
+
+    <!-- Collapsible Section -->
+    <section class="section faq-section">
+        <p class="small-heading">LEARN MORE</p>
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Why is nature important?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Nature provides clean air, water, food and a home
+                    for many living things. It is important for our
+                    health and the environment.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                How can we protect nature?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    We can protect nature by reducing waste,
+                    recycling, planting trees and keeping our
+                    surroundings clean.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                What activities can we enjoy outdoors?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    We can enjoy hiking, camping, photography,
+                    sightseeing and exploring natural destinations.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form on Image -->
+    <section id="join" class="join-section">
+        <div class="join-form">
+            <p class="small-heading">BECOME A NATURE LOVER</p>
+            <h2>Join Our Nature Explorer Community</h2>
+            <p>Sign up and start your journey with us!</p>
+
+            <form id="signupForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <input type="password" id="password"
+                       placeholder="Create Password" required>
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <h3>🌿 Explore Nature</h3>
+        <p>Discover. Explore. Appreciate.</p>
+        <p>© 2026 Explore Nature. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
