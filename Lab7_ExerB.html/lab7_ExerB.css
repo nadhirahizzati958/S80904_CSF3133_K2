@@ -1,0 +1,458 @@
+/* =================================
+   GENERAL PAGE STYLING
+================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7f2;
+    color: #263b32;
+}
+
+/* =================================
+   FIXED SIDE NAVIGATION
+================================= */
+.sidebar {
+    width: 210px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #183d32;
+    padding: 30px 20px;
+    z-index: 1000;
+}
+
+.sidebar h2 {
+    color: #e5c77a;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 25px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #e5c77a;
+    color: #183d32;
+    transform: translateX(5px);
+}
+
+/* =================================
+   MAIN CONTENT
+================================= */
+main {
+    margin-left: 210px;
+}
+
+/* =================================
+   BANNER SECTION
+================================= */
+.banner {
+    height: 300px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 85%;
+    padding: 25px 20px;
+    text-align: center;
+    color: white;
+    background-color: rgba(15, 45, 35, 0.78);
+    border-radius: 15px;
+}
+
+.banner-overlay h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.banner-overlay p {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.banner-button {
+    display: inline-block;
+    background-color: #e5c77a;
+    color: #183d32;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.banner-button:hover {
+    background-color: white;
+    transform: scale(1.05);
+}
+
+/* =================================
+   GENERAL SECTION
+================================= */
+.section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #245744;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* =================================
+   ABOUT SECTION
+================================= */
+.about-section {
+    background-color: #f5f7f2;
+}
+
+.about-section > p {
+    max-width: 750px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+.activity-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.activity-card {
+    flex: 1;
+    background-color: white;
+    padding: 25px 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.activity-card:hover {
+    transform: translateY(-5px);
+}
+
+.activity-card h3 {
+    margin-bottom: 12px;
+    color: #245744;
+}
+
+.activity-card p {
+    line-height: 1.6;
+}
+
+/* =================================
+   COACH PROFILE CARD
+================================= */
+.coach-section {
+    background-color: #e8eee7;
+}
+
+.profile-card {
+    max-width: 380px;
+    margin: 30px auto 0;
+    padding: 30px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+}
+
+.profile-card img {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #d6b96c;
+    margin-bottom: 18px;
+}
+
+.profile-card h3 {
+    color: #245744;
+    font-size: 24px;
+}
+
+.profile-card h4 {
+    color: #a17c32;
+    margin: 8px 0 15px;
+}
+
+.profile-card p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* =================================
+   SOCIAL MEDIA LINKS
+================================= */
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.social-links a {
+    color: #245744;
+    text-decoration: none;
+    border: 1px solid #245744;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: #245744;
+    color: white;
+}
+
+/* =================================
+   CONTACT BUTTON
+================================= */
+.contact-button {
+    display: inline-block;
+    background-color: #245744;
+    color: white;
+    padding: 12px 35px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    background-color: #d6b96c;
+    color: #183d32;
+}
+
+/* =================================
+   JOIN SECTION
+================================= */
+.join-section {
+    background-color: #f5f7f2;
+}
+
+.join-section > p {
+    margin-bottom: 25px;
+}
+
+/* =================================
+   FORM BACKGROUND IMAGE
+================================= */
+.form-background {
+    background-image: url("join-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 45px 20px;
+    border-radius: 15px;
+}
+
+/* =================================
+   SIGN-UP FORM
+================================= */
+.signup-form {
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    text-align: left;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.signup-form h3 {
+    text-align: center;
+    color: #245744;
+    margin-bottom: 25px;
+}
+
+/* =================================
+   PROGRESS BAR
+================================= */
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.progress-container {
+    width: 100%;
+    height: 15px;
+    background-color: #dce4dc;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #4c9b70;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+#progressMessage {
+    min-height: 22px;
+    margin: 12px 0;
+    color: #267548;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* =================================
+   FORM INPUTS
+================================= */
+.signup-form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.signup-form input,
+.signup-form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #c5d0c6;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+.signup-form input:focus,
+.signup-form select:focus {
+    border-color: #245744;
+    box-shadow: 0 0 5px rgba(36, 87, 68, 0.2);
+}
+
+/* =================================
+   SUBMIT BUTTON
+================================= */
+.signup-form button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #245744;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signup-form button:hover {
+    background-color: #d6b96c;
+    color: #183d32;
+}
+
+/* =================================
+   FOOTER
+================================= */
+footer {
+    background-color: #183d32;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+   Screens below 768px
+================================= */
+@media screen and (max-width: 767px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: fixed;
+        top: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 8px;
+    }
+
+    .sidebar h2 {
+        width: 100%;
+        margin: 0 0 5px;
+        font-size: 18px;
+    }
+
+    .sidebar a {
+        padding: 8px 10px;
+        margin: 0 3px;
+        font-size: 13px;
+    }
+
+    main {
+        margin-left: 0;
+        padding-top: 85px;
+    }
+
+    .banner {
+        height: 250px;
+    }
+
+    .banner-overlay {
+        width: 90%;
+        padding: 18px 12px;
+    }
+
+    .banner-overlay h1 {
+        font-size: 27px;
+    }
+
+    .banner-overlay p {
+        font-size: 14px;
+    }
+
+    .section {
+        padding: 45px 5%;
+    }
+
+    .activity-container {
+        flex-direction: column;
+    }
+
+    .signup-form {
+        padding: 20px;
+    }
+}

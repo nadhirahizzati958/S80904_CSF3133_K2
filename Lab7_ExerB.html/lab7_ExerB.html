@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club</title>
+
+    <!-- Link external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+
+    <!-- Link external JavaScript file -->
+    <script src="lab7_ExerB.js" defer></script>
+</head>
+<body>
+
+    <!-- Side Navigation -->
+    <nav class="sidebar">
+        <h2>KampusFit</h2>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join Us</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Banner Section -->
+        <section id="home" class="banner">
+            <img src="banner.jpg" alt="Students doing outdoor fitness activities">
+
+            <div class="banner-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Move Better, Feel Better, Live Better!</p>
+                <a href="#join" class="banner-button">Join Our Club</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <h2>About Our Club</h2>
+            <p>
+                KampusFit Club is a student fitness club that encourages
+                students to stay active, healthy and confident.
+                We organize fun activities such as jogging, aerobics,
+                badminton and fitness training.
+            </p>
+
+            <div class="activity-container">
+                <div class="activity-card">
+                    <h3>🏃 Jogging</h3>
+                    <p>Improve stamina and enjoy outdoor activities.</p>
+                </div>
+
+                <div class="activity-card">
+                    <h3>🏸 Badminton</h3>
+                    <p>Stay active while having fun with friends.</p>
+                </div>
+
+                <div class="activity-card">
+                    <h3>💪 Fitness</h3>
+                    <p>Build strength and maintain a healthy lifestyle.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Coach Profile Section -->
+        <section id="coach" class="section coach-section">
+            <h2>Meet Our Coach</h2>
+
+            <div class="profile-card">
+                <img src="coach.jpg" alt="KampusFit fitness coach">
+
+                <h3>Coach Amir</h3>
+                <h4>Fitness Trainer</h4>
+
+                <p>
+                    Coach Amir is passionate about fitness and healthy living.
+                    He guides students through fun and effective exercise
+                    activities.
+                </p>
+
+                <!-- Social Media Links -->
+                <div class="social-links">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+                </div>
+
+                <a href="#join" class="contact-button">Contact</a>
+            </div>
+        </section>
+
+        <!-- Join Section with Form on Image -->
+        <section id="join" class="section join-section">
+            <h2>Join KampusFit Club</h2>
+            <p>Become part of our active and healthy community!</p>
+
+            <div class="form-background">
+
+                <div class="signup-form">
+                    <h3>Membership Registration</h3>
+
+                    <!-- Progress Bar -->
+                    <div class="progress-info">
+                        <span>Form Completion</span>
+                        <span id="percentage">0%</span>
+                    </div>
+
+                    <div class="progress-container">
+                        <div id="progressBar" class="progress-bar"></div>
+                    </div>
+
+                    <p id="progressMessage"></p>
+
+                    <!-- Registration Form -->
+                    <form id="membershipForm">
+
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name"
+                               placeholder="Enter your full name" required>
+
+                        <label for="email">E-mail Address</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="Enter your e-mail" required>
+
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone"
+                               placeholder="Enter your phone number" required>
+
+                        <label for="activity">Preferred Activity</label>
+                        <select id="activity" name="activity" required>
+                            <option value="">-- Select Activity --</option>
+                            <option value="Jogging">Jogging</option>
+                            <option value="Badminton">Badminton</option>
+                            <option value="Aerobics">Aerobics</option>
+                            <option value="Fitness Training">Fitness Training</option>
+                        </select>
+
+                        <button type="submit" id="submitButton">
+                            Submit Registration
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 KampusFit Club | UMT</p>
+            <p>Stay Active, Stay Healthy!</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
