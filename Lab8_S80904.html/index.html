@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>FutureTech Solutions | IT Consulting &amp; Digital Transformation</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- W3Schools Bootstrap 5 Latest Compiled and Minified CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<!-- W3Schools Scrollspy Implementation -->
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="60">
+
+  <!-- ==================== W3SCHOOLS COLLAPSIBLE NAVBAR ==================== -->
+  <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top shadow-sm">
+    <div class="container">
+      <!-- Brand Logo & Name -->
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <i class="bi bi-cpu-fill text-primary fs-2 me-2"></i>
+        <div>
+          <span class="fw-bold text-dark d-block lh-1">FutureTech Solutions</span>
+          <small class="text-muted" style="font-size: 0.72rem;">IT Consulting &amp; Digital Transformation</small>
+        </div>
+      </a>
+
+      <!-- W3Schools Collapsible Toggle Button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse" id="collapsibleNavbar">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link active fw-semibold" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold" href="#services">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold" href="#contact">Contact</a>
+          </li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <!-- W3Schools Modal Trigger Button -->
+            <button type="button" class="btn btn-primary rounded-pill px-4" data-bs-toggle="modal" data-bs-target="#consultModal">
+              Get Started
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HOME PAGE: W3SCHOOLS CONTAINER-FLUID HERO BANNER ==================== -->
+  <div id="home" class="container-fluid hero-banner text-white py-5">
+    <div class="container py-5">
+      <div class="row align-items-center">
+        <!-- Left Column -->
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <span class="badge rounded-pill bg-info text-dark mb-3 px-3 py-2">
+            Enterprise IT Consulting
+          </span>
+          <h1 class="display-4 fw-bold mb-3">
+            Transforming Businesses Through Intelligent IT Solutions
+          </h1>
+          <p class="lead mb-4">
+            Strategic IT Consulting, Cloud Infrastructure, Cybersecurity, and Managed Services tailored for your growth.
+          </p>
+          <a href="#services" class="btn btn-primary btn-lg me-2 mb-2">Explore Services</a>
+          <button type="button" class="btn btn-outline-light btn-lg mb-2" data-bs-toggle="modal" data-bs-target="#consultModal">
+            Schedule a Consultation
+          </button>
+        </div>
+
+        <!-- Right Column: W3Schools Cards & Progress Bars -->
+        <div class="col-lg-6">
+          <div class="card bg-dark text-white border-secondary shadow-lg p-3">
+            <div class="card-body">
+              <h5 class="card-title text-info mb-3">
+                <i class="bi bi-speedometer2 me-2"></i>Live Cloud &amp; Infrastructure Benchmarks
+              </h5>
+
+              <p class="mb-1 small">Cloud Migration Efficiency (98%)</p>
+              <div class="progress mb-3" style="height: 12px;">
+                <div class="progress-bar bg-primary progress-bar-striped progress-bar-animated" style="width:98%"></div>
+              </div>
+
+              <p class="mb-1 small">Cybersecurity Threat Prevention (99.9%)</p>
+              <div class="progress mb-3" style="height: 12px;">
+                <div class="progress-bar bg-success progress-bar-striped progress-bar-animated" style="width:99.9%"></div>
+              </div>
+
+              <p class="mb-1 small">Client Cost Reduction Average (42%)</p>
+              <div class="progress" style="height: 12px;">
+                <div class="progress-bar bg-info progress-bar-striped progress-bar-animated" style="width:42%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== HOME HIGHLIGHTS: W3SCHOOLS 4-COLUMN GRID & CARDS ==================== -->
+  <div class="container-fluid bg-light py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Why Choose FutureTech Solutions?</h2>
+        <p class="text-muted">Company highlights and core technological strengths</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 text-center p-3 highlight-card">
+            <div class="card-body">
+              <i class="bi bi-diagram-3 text-primary display-5 mb-3"></i>
+              <h5 class="card-title fw-bold">Strategic IT Consulting</h5>
+              <p class="card-text text-muted small">
+                Tailored digital transformation roadmaps aligned with your startup or enterprise goals.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 text-center p-3 highlight-card">
+            <div class="card-body">
+              <i class="bi bi-cloud-check text-primary display-5 mb-3"></i>
+              <h5 class="card-title fw-bold">Cloud Solutions</h5>
+              <p class="card-text text-muted small">
+                Automated cloud deployment, serverless architecture, and scalable infrastructure.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 text-center p-3 highlight-card">
+            <div class="card-body">
+              <i class="bi bi-shield-lock text-primary display-5 mb-3"></i>
+              <h5 class="card-title fw-bold">Cybersecurity</h5>
+              <p class="card-text text-muted small">
+                Zero-trust security frameworks, compliance audits, and 24/7 threat monitoring.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 text-center p-3 highlight-card">
+            <div class="card-body">
+              <i class="bi bi-headset text-primary display-5 mb-3"></i>
+              <h5 class="card-title fw-bold">24/7 Managed Support</h5>
+              <p class="card-text text-muted small">
+                Dedicated certified engineers providing rapid response and continuous uptime.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ABOUT PAGE: COMPANY INFO & MISSION ==================== -->
+  <div id="about" class="container py-5">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <span class="badge bg-primary mb-2">About Us</span>
+        <h2 class="fw-bold mb-3">Empowering Innovation Since 2021</h2>
+        <p class="text-muted">
+          <strong>FutureTech Solutions</strong> is an agile IT consulting startup helping organizations modernize legacy
+          systems, migrate to resilient cloud platforms, and secure critical digital assets.
+        </p>
+
+        <!-- W3Schools Alert Box for Company Mission -->
+        <div class="alert alert-primary border-0 shadow-sm mt-4">
+          <h5 class="alert-heading fw-bold"><i class="bi bi-bullseye me-2"></i>Our Mission</h5>
+          <p class="mb-0 small">
+            To empower businesses with reliable, scalable, and intelligent technology solutions that drive measurable
+            growth and long-term competitive advantage.
+          </p>
+        </div>
+
+        <!-- Company Stats Grid -->
+        <div class="row text-center mt-4 g-3">
+          <div class="col-4">
+            <div class="border rounded p-3 bg-light">
+              <h3 class="fw-bold text-primary mb-0">50+</h3>
+              <small class="text-muted">Clients</small>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="border rounded p-3 bg-light">
+              <h3 class="fw-bold text-primary mb-0">99.9%</h3>
+              <small class="text-muted">Uptime</small>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="border rounded p-3 bg-light">
+              <h3 class="fw-bold text-primary mb-0">15+</h3>
+              <small class="text-muted">IT Experts</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: W3Schools List Group -->
+      <div class="col-lg-6">
+        <div class="card shadow-sm border-0">
+          <div class="card-header bg-primary text-white fw-bold py-3">
+            Why Businesses Partner With FutureTech
+          </div>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item py-3">
+              <i class="bi bi-check-circle-fill text-success me-2"></i>
+              <strong>Certified Cloud Architects:</strong> AWS, Microsoft Azure, and Google Cloud specialists.
+            </li>
+            <li class="list-group-item py-3">
+              <i class="bi bi-check-circle-fill text-success me-2"></i>
+              <strong>Agile &amp; Transparent Delivery:</strong> Weekly sprints with clear milestone reporting.
+            </li>
+            <li class="list-group-item py-3">
+              <i class="bi bi-check-circle-fill text-success me-2"></i>
+              <strong>Cost-Optimized Infrastructure:</strong> Average 35–42% reduction in monthly cloud spend.
+            </li>
+            <li class="list-group-item py-3">
+              <i class="bi bi-check-circle-fill text-success me-2"></i>
+              <strong>Enterprise-Grade Security:</strong> ISO 27001 and SOC 2 aligned best practices.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SERVICES PAGE: FILTERABLE SERVICE CARDS ==================== -->
+  <div id="services" class="container-fluid bg-light py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <span class="badge bg-primary mb-2">Our Services</span>
+        <h2 class="fw-bold">IT Consulting Services Offered</h2>
+        <p class="text-muted">Filter by category to explore how we can support your business</p>
+      </div>
+
+      <!-- W3Schools Button Group for Interactive Filtering -->
+      <div class="text-center mb-5">
+        <div class="btn-group flex-wrap" role="group" aria-label="Service Filters">
+          <button type="button" class="btn btn-primary filter-btn active" data-filter="all">All Services</button>
+          <button type="button" class="btn btn-outline-primary filter-btn" data-filter="cloud">Cloud &amp; DevOps</button>
+          <button type="button" class="btn btn-outline-primary filter-btn" data-filter="security">Cybersecurity</button>
+          <button type="button" class="btn btn-outline-primary filter-btn" data-filter="consulting">IT Strategy</button>
+        </div>
+      </div>
+
+      <!-- Services Cards Grid -->
+      <div class="row g-4" id="servicesContainer">
+        <!-- Service 1 -->
+        <div class="col-md-6 col-lg-4 service-card" data-category="consulting">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-body d-flex flex-column">
+              <div class="mb-2">
+                <span class="badge bg-primary">IT Strategy</span>
+              </div>
+              <h5 class="card-title fw-bold">Digital Transformation Consulting</h5>
+              <p class="card-text text-muted small">
+                End-to-end IT infrastructure assessment and phased modernization strategy for growing companies.
+              </p>
+              <a href="#contact" class="btn btn-sm btn-outline-primary mt-auto align-self-start">Inquire Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="col-md-6 col-lg-4 service-card" data-category="cloud">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-body d-flex flex-column">
+              <div class="mb-2">
+                <span class="badge bg-info text-dark">Cloud &amp; DevOps</span>
+              </div>
+              <h5 class="card-title fw-bold">Cloud Migration &amp; Architecture</h5>
+              <p class="card-text text-muted small">
+                Zero-downtime migration to AWS, Azure, or GCP with automated scaling and backup policies.
+              </p>
+              <a href="#contact" class="btn btn-sm btn-outline-primary mt-auto align-self-

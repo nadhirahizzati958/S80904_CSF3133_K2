@@ -1,0 +1,38 @@
+/* ==================== BRAND COLOR PALETTE ==================== */
+:root {
+    --ft-navy: #0b1e36;
+    --ft-blue: #0d6efd;
+    --ft-teal: #0dcaf0;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    position: relative;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* ==================== HERO BANNER ==================== */
+  .hero-banner {
+    background: linear-gradient(135deg, #081526 0%, #102d52 60%, #0f4c75 100%);
+  }
+  
+  /* ==================== CARD HOVER EFFECTS ==================== */
+  .highlight-card,
+  .service-card .card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  
+  .highlight-card:hover,
+  .service-card .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12) !important;
+  }
+  
+  /* ==================== NAVBAR ACTIVE LINK ==================== */
+  .navbar-nav .nav-link.active {
+    color: var(--ft-blue) !important;
+    border-bottom: 2px solid var(--ft-blue);
+  }
