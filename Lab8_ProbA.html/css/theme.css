@@ -1,0 +1,53 @@
+/* Pantai Permai Resort theme: brand colours and typography */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-font-family: 'Poppins', sans-serif;
+  --bs-body-color: #22333B;
+}
+
+body { font-family: var(--bs-body-font-family); color: var(--bs-body-color); }
+h1, h2, h3, .navbar-brand { font-family: 'Playfair Display', serif; }
+.navbar { background-color: var(--brand-dark); }
+.navbar-brand { font-weight: 700; }
+.brand-logo { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--brand-accent); color: var(--brand-dark); }
+.nav-link.active, .nav-link:hover { color: var(--brand-accent) !important; }
+.btn-brand { background: var(--brand-accent); color: var(--brand-dark); border: 1px solid var(--brand-accent); font-weight: 600; }
+.btn-brand:hover, .btn-brand:focus { background: #dda12e; color: var(--brand-dark); border-color: #dda12e; }
+.hero-slide { min-height: 490px; display: grid; place-items: center; background-size: cover; background-position: center; color: white; }
+.hero-one { background-image: linear-gradient(110deg, rgba(11,60,73,.82), rgba(14,116,144,.55)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80'); }
+.hero-two { background-image: linear-gradient(110deg, rgba(11,60,73,.82), rgba(14,116,144,.55)), url('https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1600&q=80'); }
+.hero-three { background-image: linear-gradient(110deg, rgba(11,60,73,.82), rgba(14,116,144,.55)), url('https://images.unsplash.com/photo-1496947850313-7743325fa58c?auto=format&fit=crop&w=1600&q=80'); }
+.hero-content { max-width: 900px; padding: 2rem; text-shadow: 0 2px 8px rgba(0,0,0,.55); }
+.hero-content .btn { text-shadow: none; }
+.section-padding { padding: 4.5rem 0; }
+.sand-section { background: var(--brand-sand); }
+.eyebrow { color: var(--brand); font-size: .75rem; font-weight: 600; letter-spacing: .12em; }
+.section-title { display: inline-block; position: relative; margin-bottom: 1.2rem; }
+.section-title::after { content: ''; display: block; width: 58px; height: 3px; margin: .6rem auto 0; background: var(--brand-accent); }
+.section-title.text-start::after { margin-left: 0; }
+.about-image { width: 100%; max-height: 360px; object-fit: cover; border-radius: 14px; }
+.room-card { border: 0; box-shadow: 0 3px 14px rgba(11,60,73,.10); overflow: hidden; }
+.room-card:hover { transform: translateY(-5px); transition: transform .2s ease; }
+.featured-card { outline: 2px solid rgba(14,116,144,.45); }
+.room-picture { height: 175px; background-size: cover; background-position: center; }
+.room-garden { background-image: linear-gradient(135deg, #8bc7c7, #147c94); }
+.room-sea { background-image: linear-gradient(135deg, #f2b544, #0e7490); }
+.room-family { background-image: linear-gradient(135deg, #a8d9df, #0b3c49); }
+.card-footer { background: white; border-top: 1px solid #eee; }
+.accordion-button:not(.collapsed) { background: #e6f3f5; color: var(--brand-dark); }
+.site-footer { background: var(--brand-dark); color: white; padding: 3rem 0 1.5rem; font-size: .9rem; }
+.site-footer a { color: #f8d58c; text-decoration: none; }
+.site-footer a:hover { text-decoration: underline; }
+.site-footer hr { border-color: rgba(255,255,255,.25); }
+@media (max-width: 576px) {
+  .hero-slide { min-height: 390px; }
+  .hero-content h1, .hero-content h2 { font-size: 2.2rem; }
+  .section-padding { padding: 3rem 0; }
+}
