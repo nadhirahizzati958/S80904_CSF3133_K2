@@ -1,0 +1,68 @@
+/* Google Fonts: Poppins for body text and Montserrat for headings. */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap');
+
+/* Brand variables override Bootstrap's primary theme colour. */
+:root {
+  --bs-primary: #6D28D9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: 'Poppins', sans-serif;
+  --bs-body-color: #292344;
+  --tech-purple: #6D28D9;
+  --tech-dark: #24134D;
+  --tech-yellow: #FFC928;
+  --tech-light: #F5F2FF;
+}
+
+/* General typography and spacing. */
+body { font-family: var(--bs-body-font-family); color: var(--bs-body-color); }
+h1, h2, h3, .navbar-brand { font-family: 'Montserrat', sans-serif; }
+p { line-height: 1.6; }
+
+/* Navigation bar and active link. */
+.navbar { background: var(--tech-purple); }
+.navbar-brand { font-weight: 800; }
+.nav-link { color: rgba(255,255,255,.85) !important; }
+.nav-link.active, .nav-link:hover { color: var(--tech-yellow) !important; border-bottom: 2px solid var(--tech-yellow); }
+.btn-cart { background: var(--tech-yellow); color: #24134D; font-weight: 600; }
+
+/* Hero header uses a cover background and readable white text. */
+.store-hero {
+  padding: 4.5rem 0;
+  color: white;
+  background: linear-gradient(115deg, rgba(36,19,77,.96), rgba(109,40,217,.82)),
+              url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80') center/cover;
+}
+.store-hero h1 { text-shadow: 0 2px 8px rgba(0,0,0,.25); }
+.hero-device {
+  max-width: 380px;
+  height: 235px;
+  margin: auto;
+  padding: 25px 35px 18px;
+  border-radius: 12px;
+  background: #17133b;
+  box-shadow: 0 12px 28px rgba(0,0,0,.25);
+}
+.device-screen { height: 155px; padding: 12px; border: 8px solid #7C3AED; border-radius: 8px; background: #d8c9ff; }
+.device-screen span { display: block; width: 100%; height: 100%; background: linear-gradient(135deg, #c4b5fd, #f3e8ff); }
+.device-base { width: 115%; height: 9px; margin: 10px 0 0 -7.5%; border-radius: 10px; background: #f8fafc; }
+
+/* Product section and responsive Bootstrap cards. */
+.section-space { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+.section-heading { display: inline-block; border-bottom: 3px solid var(--tech-yellow); padding-bottom: .45rem; margin-bottom: .7rem; }
+.product-card { border: 1px solid #e8e3f5; border-radius: 12px; overflow: hidden; box-shadow: 0 3px 12px rgba(36,19,77,.08); transition: transform .2s ease, box-shadow .2s ease; }
+.product-card:hover { transform: translateY(-6px); box-shadow: 0 10px 22px rgba(36,19,77,.16); }
+.product-picture { height: 175px; background-size: cover; background-position: center; }
+.mouse-picture { background-image: linear-gradient(135deg, #c4b5fd, #6D28D9); }
+.hub-picture { background-image: linear-gradient(135deg, #fbbf24, #7e22ce); }
+.stand-picture { background-image: linear-gradient(135deg, #a5b4fc, #24134D); }
+.product-price { color: var(--tech-purple); font-weight: 700; }
+.btn-primary { --bs-btn-bg: var(--tech-yellow); --bs-btn-border-color: var(--tech-yellow); --bs-btn-color: #24134D; --bs-btn-hover-bg: #e9b51e; --bs-btn-hover-border-color: #e9b51e; --bs-btn-hover-color: #24134D; font-weight: 600; }
+
+/* Contact section and footer. */
+.contact-section { background: var(--tech-light); }
+.store-footer { padding: 1.4rem 0; background: var(--tech-dark); color: white; }
+@media (max-width: 575.98px) {
+  .store-hero { padding: 3rem 0; text-align: center; }
+  .hero-device { max-width: 300px; height: 200px; }
+  .device-screen { height: 125px; }
+}
