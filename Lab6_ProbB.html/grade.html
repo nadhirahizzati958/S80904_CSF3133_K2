@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+    <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main heading -->
+    <header>
+        <h1>Student Grade Calculator</h1>
+        <p>Enter a student's name and mark to calculate the grade.</p>
+    </header>
+
+    <main>
+        <!-- Form for student name and mark -->
+        <section class="panel">
+            <form name="gradeForm" onsubmit="return checkMark();">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter student name">
+
+                <label for="mark">Mark (0-100):</label>
+                <input type="text" id="mark" name="mark" placeholder="Enter mark">
+
+                <div class="buttons">
+                    <button type="submit">Check Grade</button>
+                    <button type="button" onclick="generateRandomMark()">Random Mark</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Display the grade result and checking date -->
+        <section class="panel">
+            <h2>Result</h2>
+            <p id="result" aria-live="polite"></p>
+            <p id="checkedTime"></p>
+        </section>
+
+        <!-- Display the grade range table -->
+        <section class="panel">
+            <button type="button" onclick="showTable()">Show Grade Table</button>
+            <div id="tableContainer"></div>
+        </section>
+    </main>
+
+    <!-- External JavaScript file -->
+    <script src="grade.js"></script>
+</body>
+</html>
